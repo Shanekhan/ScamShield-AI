@@ -1,38 +1,79 @@
-# ScamShield AI
+# 🛡️ ScamShield AI
+### Think Before You Click.
 
-An intelligent SMS spam detection application built using Natural Language Processing and Machine Learning.
+An intelligent SMS spam detection application powered by Natural Language Processing (NLP) and Machine Learning.
 
-## Overview
+<p align="center">
+  <a href="https://scamshield-pro.streamlit.app/">
+    <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open Live App">
+  </a>
+</p>
 
-ScamShield AI analyzes SMS messages and classifies them as either Spam or Legitimate (Ham) using a trained Machine Learning model.
+<p align="center">
+  <b>🚀 Live Demo:</b>
+  <a href="https://scamshield-pro.streamlit.app/">ScamShield AI – Try the Application</a>
+</p>
 
-## Features
+---
 
-- SMS spam detection
-- Text preprocessing using NLP
-- TF-IDF feature extraction
-- Multinomial Naive Bayes classification
-- Prediction confidence scores
-- Interactive Streamlit interface
+## 📌 Overview
 
-## Tech Stack
+ScamShield AI is an NLP-based application designed to identify potentially suspicious SMS messages and classify them as **Spam** or **Legitimate (Ham)**.
 
-- Python
-- Pandas & NumPy
-- Scikit-learn
-- NLP (TF-IDF)
-- Multinomial Naive Bayes
-- Streamlit
+The application uses text preprocessing, TF-IDF feature extraction, and a Multinomial Naive Bayes classifier to analyze message patterns and generate predictions.
 
-## Dataset
+Its goal is to help users recognize potentially misleading messages and make more informed decisions before interacting with suspicious content.
 
-UCI SMS Spam Collection Dataset
+## ✨ Key Features
+
+- **SMS Classification:** Classifies messages as Spam or Legitimate.
+- **NLP Processing:** Cleans and transforms raw text into numerical features.
+- **Spam Probability:** Displays the model's estimated spam probability.
+- **Suspicious Keyword Detection:** Identifies predefined potentially risky terms.
+- **Interactive Interface:** Simple and accessible Streamlit application.
+- **Prediction History:** Displays recent message analyses.
+- **Analytics:** Summarizes analyzed, spam and legitimate messages.
+
+## 🧠 Machine Learning Architecture
+
+ScamShield AI follows a lightweight NLP pipeline:
+
+1. **Text Preprocessing:** Lowercasing, URL normalization and removal of unnecessary characters.
+2. **Feature Extraction:** TF-IDF converts text into numerical representations.
+3. **Model Training:** Multinomial Naive Bayes learns patterns from labeled SMS messages.
+4. **Prediction:** Classifies unseen messages into Spam or Ham.
+5. **Evaluation:** Measures performance using classification metrics and a confusion matrix.
+
+### Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas & NumPy | Data processing |
+| Scikit-learn | Machine Learning |
+| TF-IDF | Text feature extraction |
+| Multinomial Naive Bayes | Classification |
+| Matplotlib & Seaborn | Data visualization |
+| Streamlit | Interactive web application |
+| Joblib | Model serialization |
+| Google Colab | Model development and training |
+
+## 📊 Dataset
+
+**UCI SMS Spam Collection Dataset**
+
+The project uses the publicly available SMS Spam Collection dataset containing 5,574 labeled SMS messages.
+
+- `ham`: Legitimate messages
+- `spam`: Spam messages
+
+Dataset source:
 
 https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 
-## Model Evaluation
+## 📈 Model Evaluation
 
-Model performance is evaluated using:
+The model is evaluated using:
 
 - Accuracy
 - Precision
@@ -40,10 +81,21 @@ Model performance is evaluated using:
 - F1-score
 - Confusion Matrix
 
-## Project Structure
+Actual evaluation results are generated from the held-out test dataset in the training notebook.
+
+## 🖥️ Application Preview
+
+Try the live application:
+
+**https://scamshield-pro.streamlit.app/**
+
+Users can paste an SMS message, run the analysis and review the classification results through an interactive interface.
+
+## 📂 Project Structure
 
 ```text
 ScamShield-AI/
+│
 ├── app.py
 ├── scamshield_model.pkl
 ├── ScamShield_AI_Model.ipynb
@@ -51,14 +103,72 @@ ScamShield-AI/
 └── README.md
 ```
 
-## Limitations
+## ⚙️ Run Locally
 
-The initial model is trained on an English SMS dataset. Its predictions should not be treated as proof that a message is safe or fraudulent.
+Clone the repository:
 
-## Deployment
+```bash
+git clone https://github.com/YOUR_USERNAME/ScamShield-AI.git
+```
 
-The application will be deployed using Streamlit Community Cloud.
+Navigate to the project:
 
-## Author
+```bash
+cd ScamShield-AI
+```
 
-Shanzay Khan
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## ☁️ Deployment
+
+The application is deployed using **Streamlit Community Cloud** and connected to GitHub for application updates.
+
+Live application:
+
+https://scamshield-pro.streamlit.app/
+
+## ⚠️ Limitations
+
+- The model is trained on an English SMS dataset.
+- It may not reliably identify modern phishing, banking fraud, WhatsApp scams or Urdu messages.
+- Suspicious keyword indicators are rule-based hints and are not explanations of the model's internal decisions.
+- A legitimate prediction does not guarantee that a message is safe.
+- Model confidence should not be interpreted as a guarantee of correctness.
+
+ScamShield AI is an experimental educational project and should not replace professional security tools.
+
+## 🔮 Future Improvements
+
+- Multilingual scam detection, including Urdu.
+- Improved classification using advanced NLP models.
+- Phishing URL analysis.
+- Explainable AI techniques.
+- Larger and more recent scam-message datasets.
+- Improved detection of financial and impersonation scams.
+
+## 👩‍💻 Author
+
+**Shanzay Khan**
+
+Data Science & AI/ML Learner
+
+- GitHub: https://github.com/Shanekhan
+- LinkedIn: https://www.linkedin.com/in/shanzaykhan
+
+---
+
+<p align="center">
+  Built with Python, Natural Language Processing & Machine Learning.
+  <br>
+  <b>ScamShield AI — Think Before You Click.</b>
+</p>
