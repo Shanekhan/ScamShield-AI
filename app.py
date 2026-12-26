@@ -138,20 +138,20 @@ header[data-testid="stHeader"] {
 }
 
 .section-subtitle {
-    color: #7B8493;
+    color: #596477;
     font-size: 13px;
     margin-bottom: 20px;
 }
 
-/* Cards */
+/* Information Cards */
 
 .info-card {
-    background: rgba(255,255,255,0.83);
-    border: 1px solid #F0ECEB;
+    background: rgba(255,255,255,0.95);
+    border: 1px solid #E8E1E8;
     border-radius: 19px;
     padding: 22px;
     min-height: 145px;
-    box-shadow: 0 8px 25px rgba(36, 43, 64, 0.035);
+    box-shadow: 0 8px 25px rgba(36, 43, 64, 0.045);
 }
 
 .info-card h4 {
@@ -161,7 +161,7 @@ header[data-testid="stHeader"] {
 }
 
 .info-card p {
-    color: #778094;
+    color: #596477;
     font-size: 13px;
     line-height: 1.65;
 }
@@ -169,6 +169,8 @@ header[data-testid="stHeader"] {
 .pastel-icon {
     font-size: 25px;
 }
+
+/* Analyzer Card */
 
 .analyzer-card {
     background: #FFFFFF;
@@ -181,8 +183,8 @@ header[data-testid="stHeader"] {
 /* Inputs */
 
 .stTextArea textarea {
-    background: #FCFBFA !important;
-    border: 1px solid #EAE6E5 !important;
+    background: #FFFFFF !important;
+    border: 1px solid #DDD6D8 !important;
     border-radius: 13px !important;
     color: #17243C !important;
     font-size: 14px !important;
@@ -190,7 +192,16 @@ header[data-testid="stHeader"] {
 
 .stTextArea textarea:focus {
     border-color: #E49AAA !important;
-    box-shadow: 0 0 0 2px rgba(228,154,170,0.12) !important;
+    box-shadow: 0 0 0 2px rgba(228,154,170,0.16) !important;
+}
+
+/* Selectbox */
+
+.stSelectbox div[data-baseweb="select"] > div {
+    background: #FFFFFF;
+    border-color: #DDD6D8;
+    color: #17243C;
+    border-radius: 11px;
 }
 
 /* Buttons */
@@ -213,35 +224,168 @@ header[data-testid="stHeader"] {
     border: none;
 }
 
-/* Results */
+/* --------------------------------
+   PREMIUM RESULTS DASHBOARD
+-------------------------------- */
 
 .result-box {
-    padding: 24px;
-    border-radius: 18px;
-    margin-top: 16px;
+    padding: 27px;
+    border-radius: 20px;
+    margin-top: 18px;
     border: 1px solid transparent;
+    box-shadow: 0 8px 25px rgba(36,43,64,0.06);
 }
 
 .spam-result {
-    background: #FCE8E9;
-    border-color: #F4CFD2;
+    background: linear-gradient(120deg, #FBE0E5, #F9E9EE);
+    border: 1px solid #EBAAB9;
 }
 
 .ham-result {
-    background: #E5F4EA;
-    border-color: #CBE8D3;
+    background: linear-gradient(120deg, #DDF2E5, #EAF6EE);
+    border: 1px solid #A9D9B8;
 }
 
 .result-title {
     font-size: 23px;
     font-weight: 800;
-    color: #17243C;
+}
+
+.spam-result .result-title {
+    color: #9D294A;
+}
+
+.ham-result .result-title {
+    color: #216B43;
 }
 
 .result-description {
-    color: #596477;
+    color: #39465B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 9px;
+}
+
+/* Metric Cards */
+
+.metric-card {
+    padding: 20px;
+    border-radius: 17px;
+    min-height: 112px;
+    border: 1px solid #E8E1E8;
+    margin-top: 12px;
+}
+
+.metric-pink {
+    background: #FBE7EC;
+    border-color: #EFC5D0;
+}
+
+.metric-blue {
+    background: #E4F1F9;
+    border-color: #C4DFEF;
+}
+
+.metric-purple {
+    background: #EEE9FA;
+    border-color: #D8CCF0;
+}
+
+.metric-label {
+    color: #39465B;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+.metric-value {
+    color: #17243C;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+/* Probability Bar */
+
+.probability-heading {
+    color: #17243C;
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 24px;
+    margin-bottom: 9px;
+}
+
+.probability-track {
+    height: 13px;
+    background: #EAE7EB;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.probability-fill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.probability-spam {
+    background: linear-gradient(90deg, #E98DA4, #C94F72);
+}
+
+.probability-safe {
+    background: linear-gradient(90deg, #83CDA0, #399866);
+}
+
+/* Keyword Chips */
+
+.keyword-chip {
+    display: inline-block;
+    background: #FCE5EC;
+    color: #9D3456;
+    border: 1px solid #EFC2D0;
+    border-radius: 20px;
+    padding: 7px 13px;
+    margin: 4px 5px 4px 0;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.no-keywords {
+    background: #E8F1F8;
+    color: #365C79;
+    padding: 13px 16px;
+    border-radius: 12px;
     font-size: 13px;
-    line-height: 1.7;
+}
+
+.result-caption {
+    color: #596477;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* Expanders */
+
+div[data-testid="stExpander"] {
+    background: #FFFFFF;
+    border: 1px solid #E8E1E8;
+    border-radius: 13px;
+}
+
+/* Streamlit Metrics */
+
+div[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #E8E1E8;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #596477 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #17243C !important;
 }
 
 /* Footer */
@@ -251,15 +395,8 @@ header[data-testid="stHeader"] {
     padding-top: 22px;
     margin-top: 45px;
     text-align: center;
-    color: #858C99;
+    color: #667085;
     font-size: 12px;
-}
-
-div[data-testid="stMetric"] {
-    background: white;
-    border: 1px solid #F0ECEB;
-    padding: 15px;
-    border-radius: 15px;
 }
 
 </style>
@@ -314,7 +451,6 @@ def clean_text(text):
 
 # --------------------------------------------------
 # 5. SUSPICIOUS KEYWORD DETECTION
-# Heuristic indicators, not model explanations
 # --------------------------------------------------
 
 SUSPICIOUS_WORDS = [
@@ -528,7 +664,7 @@ with st.form("message_form"):
 
 
 # --------------------------------------------------
-# 11. ANALYSIS RESULTS
+# 11. ANALYSIS RESULTS - PREMIUM DESIGN
 # --------------------------------------------------
 
 result = st.session_state.result
@@ -544,6 +680,10 @@ if result:
 
     is_spam = result["prediction"] == "spam"
 
+    spam_percentage = result["spam_probability"] * 100
+    confidence = result["confidence"]
+    suspicious_count = len(result["suspicious_words"])
+
     if is_spam:
 
         st.markdown("""
@@ -552,9 +692,9 @@ if result:
                 ⚠️ Potential Spam Detected
             </div>
             <div class="result-description">
-                The model classified this message as spam.
-                Avoid clicking unknown links or sharing
-                sensitive information.
+                Our machine learning model classified this
+                message as spam. Avoid clicking unknown links
+                or sharing sensitive information.
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -567,57 +707,90 @@ if result:
                 ✓ Likely Legitimate Message
             </div>
             <div class="result-description">
-                The model classified this message as legitimate.
-                However, this does not guarantee that
-                the message is safe.
+                Our machine learning model classified this
+                message as legitimate. However, always verify
+                unexpected requests independently.
             </div>
         </div>
         """, unsafe_allow_html=True)
 
+    # Metric Cards
+
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.metric(
-            "Spam Probability",
-            f"{result['spam_probability'] * 100:.2f}%"
-        )
+        st.markdown(f"""
+        <div class="metric-card metric-pink">
+            <div class="metric-label">SPAM PROBABILITY</div>
+            <div class="metric-value">{spam_percentage:.2f}%</div>
+        </div>
+        """, unsafe_allow_html=True)
 
     with col2:
-        st.metric(
-            "Model Confidence",
-            f"{result['confidence']:.2f}%"
-        )
+        st.markdown(f"""
+        <div class="metric-card metric-blue">
+            <div class="metric-label">MODEL CONFIDENCE</div>
+            <div class="metric-value">{confidence:.2f}%</div>
+        </div>
+        """, unsafe_allow_html=True)
 
     with col3:
-        st.metric(
-            "Suspicious Indicators",
-            len(result["suspicious_words"])
-        )
+        st.markdown(f"""
+        <div class="metric-card metric-purple">
+            <div class="metric-label">SUSPICIOUS INDICATORS</div>
+            <div class="metric-value">{suspicious_count}</div>
+        </div>
+        """, unsafe_allow_html=True)
 
-    st.markdown("#### Suspicious keywords")
+    # Spam Probability Visualization
+
+    bar_class = (
+        "probability-spam" if is_spam
+        else "probability-safe"
+    )
+
+    st.markdown(f"""
+    <div class="probability-heading">
+        Spam Probability Analysis
+        <span style="float:right;">{spam_percentage:.2f}%</span>
+    </div>
+
+    <div class="probability-track">
+        <div class="probability-fill {bar_class}"
+             style="width:{spam_percentage:.2f}%;">
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    # Suspicious Keywords
+
+    st.markdown("#### Suspicious Keywords")
 
     if result["suspicious_words"]:
 
-        tags = " ".join(
-            f"`{word}`"
+        chips = "".join(
+            f'<span class="keyword-chip">{html.escape(word)}</span>'
             for word in result["suspicious_words"]
         )
 
-        st.markdown(tags)
+        st.markdown(chips, unsafe_allow_html=True)
 
     else:
 
-        st.info(
-            "No predefined suspicious keywords were detected."
-        )
+        st.markdown("""
+        <div class="no-keywords">
+            ✓ No predefined suspicious keywords detected.
+        </div>
+        """, unsafe_allow_html=True)
 
-    st.caption(
-        "Keyword indicators are rule-based hints, "
-        "not an explanation of the ML model's internal decision."
-    )
+    st.markdown("""
+    <div class="result-caption">
+        Keyword indicators are rule-based hints,
+        not explanations of the model's internal decision.
+    </div>
+    """, unsafe_allow_html=True)
 
     with st.expander("View analyzed message"):
-
         st.write(result["message"])
 
 
